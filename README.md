@@ -3,7 +3,7 @@
 <h1 align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/DynamoDB.png" width="80px" />
   <br>
-  ⚡ Amazon DynamoDB Automation Project
+  ⚡ Amazon DynamoDB 
 </h1>
 
 <h3 align="center">
